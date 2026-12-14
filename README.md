@@ -4,6 +4,18 @@
 
 I’m a Brooklyn-based HR and People Operations practitioner, educator, and creative producer. At SD Consult Services NY, I build practical hiring and learning tools. My community and carnival work has taught me how to coordinate teams, partners, and projects with a lot of moving parts. I hold an M.S. in Human Capital Management from NYU and a B.S. in Psychology from CUNY.
 
+## Project management in practice
+
+I plan and deliver projects across hiring, events, community programs, and academic work. My strengths are defining scope, building schedules and budgets, coordinating vendors and stakeholders, managing risks, and tracking what was actually delivered.
+
+| Project | What I managed | Result |
+| --- | --- | --- |
+| GLOW Monday Night Mas (Aug. 2025) | Production schedule, international sourcing and shipping, sponsors, vendors, and event-day coordination | Delivered a Grenada production involving 135 participants, 4 vendors, and 6 sponsors. |
+| M Iz We Carnival Shuttles (2023–2025) | Route planning, driver onboarding, dispatch and passenger communication | The operations brief records growth from one 9-seat van to three 18-seat shuttles. |
+| Lyfe Stylz hiring (2026) | Defined hiring criteria, built a 105-point scorecard, and coordinated a two-stage selection process | Sourced and screened 69+ candidates. |
+| Niecy’s Helping Hands (Dec. 2021) | Coordinated a six-person team, volunteer chefs, donors, and shelter distribution | Served 125 people across three Brooklyn shelters. |
+| Connectifyr HRIS (Oct. 17, 2025) | NYU team case on requirements, vendor trade-offs, implementation planning, and project economics | Delivered a classroom business case and adapted it into a [working decision tool](https://sduncan34.github.io/connectifyr-hris-decision-lab/). No implementation is claimed. |
+
 ## HR, people analytics, and partnerships
 
 ### Lyfe Stylz Unisex Salon | Structured hiring
@@ -14,6 +26,15 @@ Through Extern, I analyzed employee feedback and proposed a six-week pilot for c
 
 ### Khan Academy | Strategic partnerships and growth
 For my current Extern program, I studied the Khanmigo teacher partnership, compared models that could support free access for learners, and screened six K–12 partnership prospects. My two proposed deals explored transportation-themed math with Toyota and bilingual soccer-themed math with Lenovo. These were proposals, not signed partnerships. [See the projects on Extern](https://extern.com/portfolios/shaniceduncan).
+
+## NYC documentation and public health work
+
+Since 2020, my NYC work has included documentation support, public health outreach, and helping people organize paperwork.
+
+- **Documentation specialist:** Organized records and supporting materials, checked documents for completeness, and tracked follow-up.
+- **COVID-19 contact tracer | 2020:** Supported public health outreach and case documentation on a temporary NYC assignment.
+- **Citizenship paperwork:** Helped prepare and organize application materials and supporting documents in an administrative capacity.
+- **Benefits and healthcare proxy paperwork:** Helped people organize benefits documents and prepare healthcare proxy paperwork for their review and signature.
 
 ## Education and community
 
