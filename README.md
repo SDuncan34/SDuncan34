@@ -1,5 +1,7 @@
 # Shanice J. Duncan, MS
 
+**Featured: [SD Consult Services NY](https://tinyurl.com/SDCNY)** · [HR & People Operations Portfolio](https://tinyurl.com/ShaniceDuncanHRPortfolio)
+
 I’m a Brooklyn-based HR and People Operations practitioner, educator, and creative producer. At SD Consult Services NY, I build practical hiring and learning tools. My community and carnival work has taught me how to coordinate teams, partners, and projects with a lot of moving parts. I hold an M.S. in Human Capital Management from NYU and a B.S. in Psychology from CUNY.
 
 ## HR, people analytics, and partnerships
