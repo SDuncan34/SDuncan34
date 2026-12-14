@@ -10,7 +10,7 @@ I plan and deliver projects across hiring, events, community programs, and acade
 
 | Project | What I managed | Result |
 | --- | --- | --- |
-| GLOW Monday Night Mas (Aug. 2025) | Production schedule, international sourcing and shipping, sponsors, vendors, and event-day coordination | Delivered a Grenada production involving 135 participants, 4 vendors, and 6 sponsors. |
+| GLOW Monday Night Mas (Aug. 2025) | Executive production, digital registration and ticketing, analytics, finance, workforce, sourcing and fulfillment | 106 participants (104 paid), four vendors and six sponsors. |
 | M Iz We Carnival Shuttles (2023–2025) | Route planning, driver onboarding, dispatch and passenger communication | The operations brief records growth from one 9-seat van to three 18-seat shuttles. |
 | Lyfe Stylz hiring (2026) | Defined hiring criteria, built a 105-point scorecard, and coordinated a two-stage selection process | Sourced and screened 69+ candidates. |
 | Niecy’s Helping Hands (Dec. 2021) | Coordinated a six-person team, volunteer chefs, donors, and shelter distribution | Served 125 people across three Brooklyn shelters. |
@@ -50,7 +50,9 @@ I coordinated a meal initiative that served 125 people across three Brooklyn she
 ## Event production and transportation logistics
 
 ### GLOW Monday Night Mas | Grenada, August 11, 2025
-As producer and creative director, I coordinated 135 participants, four vendors, and six sponsors. I oversaw international production for five original costume designs, coordinated shipping and inventory, and managed the event truck, vendors, and parade-route timing. [See the GLOW case study on Vizzy](https://vizzy.com/@shaniceduncan).
+**Executive Producer & Business Technology Project Lead, NCD Productions.** Led the four-month SpiceMas project from concept through delivery. Customized Go2Fete and Eventbrite pages and coordinated Typeform and Square workflows. Used AI-assisted coding for dashboard prototypes, UTM tracking for campaigns, and Excel to reconcile registrations and payments. Managed pricing, budgets, staffing, international procurement, inventory, shipping and event-day operations.
+
+GLOW reached 106 final participants (104 paid), four vendors and six sponsors. The campaign reported 825K+ impressions and 37,665 sponsor-placement views as separate measures. [Read the expanded case study](https://shanice-duncan-creative-portfolio.sugaryadage67.chatgpt.site/#glow) or [see more on Vizzy](https://vizzy.com/@shaniceduncan).
 
 ### M Iz We / Marcus Crew Carnival Shuttles | Brooklyn, 2023–2025
 I coordinated routes, driver onboarding, dispatch, pickup and drop-off schedules, and passenger updates across multiple Carnival shuttle seasons. My operations brief documents the fleet growing from one 9-seat van to three 18-seat shuttles as demand grew. These figures describe fleet capacity, not total ridership.
