@@ -26,10 +26,18 @@ I served on the usher board and supported the church’s December 2021 community
 ### Niecy’s Helping Hands | Brooklyn shelter outreach
 I coordinated a meal initiative that served 125 people across three Brooklyn shelters. I worked with a six-person team, volunteer chefs, and 20 donors to bring the effort together.
 
-## Creative production and design
+## Event production and transportation logistics
 
-### GLOW Monday Night Mas | Carnival production
-I produced and creatively directed GLOW Monday Night Mas in Grenada. The 2025 production brought together 135 participants and involved seven models, four vendors, and six sponsors. [See the GLOW case study on Vizzy](https://vizzy.com/@shaniceduncan).
+### GLOW Monday Night Mas | Grenada, August 11, 2025
+As producer and creative director, I coordinated 135 participants, four vendors, and six sponsors. I oversaw international production for five original costume designs, coordinated shipping and inventory, and managed the event truck, vendors, and parade-route timing. [See the GLOW case study on Vizzy](https://vizzy.com/@shaniceduncan).
+
+### M Iz We / Marcus Crew Carnival Shuttles | Brooklyn, 2023–2025
+I coordinated routes, driver onboarding, dispatch, pickup and drop-off schedules, and passenger updates across multiple Carnival shuttle seasons. My operations brief documents the fleet growing from one 9-seat van to three 18-seat shuttles as demand grew. These figures describe fleet capacity, not total ridership.
+
+### J’Ouvert City International | Brooklyn, 2025
+As Branding Coordinator and Stakeholder Liaison, I supported Labor Day J’Ouvert with stakeholder communications and parade-day coordination. I also designed the logo used on the event’s security credentials.
+
+## Creative design
 
 ### Graphic design for ad campaigns | Event and brand promotion
 I create campaign graphics for carnival, events, and small-business promotion. My work includes digital flyers, social graphics, and branded assets adapted for different placements and audiences. [See my creative work on Vizzy](https://vizzy.com/@shaniceduncan).
