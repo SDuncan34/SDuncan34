@@ -1,0 +1,35 @@
+# Shanice J. Duncan, MS
+
+I’m a Brooklyn-based HR and People Operations practitioner, educator, and creative producer. At SD Consult Services NY, I build practical hiring and learning tools. My community and carnival work has taught me how to coordinate teams, partners, and projects with a lot of moving parts. I hold an M.S. in Human Capital Management from NYU and a B.S. in Psychology from CUNY.
+
+## HR, people analytics, and partnerships
+
+### Lyfe Stylz Unisex Salon | Structured hiring
+I sourced and screened 69+ candidates for a Brooklyn salon and built interview guides, a scorecard, and a two-stage process to help the client compare candidates consistently. [See the case study on Vizzy](https://vizzy.com/@shaniceduncan).
+
+### Amazon People Analytics | Promotion transparency
+Through Extern, I analyzed employee feedback and proposed a six-week pilot for clearer internal job postings, consistent evaluation, and useful feedback for unsuccessful candidates. The pilot was a proposal, not an implemented Amazon program. [Run the Python demo](https://github.com/SDuncan34/promotion-transparency-demo) using fictional data.
+
+### Khan Academy | Strategic partnerships and growth
+For my current Extern program, I studied the Khanmigo teacher partnership, compared models that could support free access for learners, and screened six K–12 partnership prospects. My two proposed deals explored transportation-themed math with Toyota and bilingual soccer-themed math with Lenovo. These were proposals, not signed partnerships. [See the projects on Extern](https://extern.com/portfolios/shaniceduncan).
+
+## Education and community
+
+### SD Tutoring & Advisement | Individual learning support
+I provide tutoring and career and education advising. My work has included one-on-one support for seven learners, using IXL and library-based sessions.
+
+### St. Augustine Episcopal Church initiative | Community food outreach
+I served on the usher board and supported the church’s December 2021 community food drive in Brooklyn. This is separate from the shelter outreach entry below.
+
+### Niecy’s Helping Hands | Brooklyn shelter outreach
+I coordinated a meal initiative that served 125 people across three Brooklyn shelters. I worked with a six-person team, volunteer chefs, and 20 donors to bring the effort together.
+
+## Creative production and design
+
+### GLOW Monday Night Mas | Carnival production
+I produced and creatively directed GLOW Monday Night Mas in Grenada. The 2025 production brought together 135 participants and involved seven models, four vendors, and six sponsors. [See the GLOW case study on Vizzy](https://vizzy.com/@shaniceduncan).
+
+### Graphic design for ad campaigns | Event and brand promotion
+I create campaign graphics for carnival, events, and small-business promotion. My work includes digital flyers, social graphics, and branded assets adapted for different placements and audiences. [See my creative work on Vizzy](https://vizzy.com/@shaniceduncan).
+
+[LinkedIn](https://www.linkedin.com/in/ShaniceDuncan/) · [Vizzy](https://vizzy.com/@shaniceduncan) · [Extern](https://extern.com/portfolios/shaniceduncan)
