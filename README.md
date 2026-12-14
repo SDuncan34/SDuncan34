@@ -46,3 +46,5 @@ I create campaign graphics for carnival, events, and small-business promotion. M
 
 ### Connectifyr | HRIS decision lab
 **October 17, 2025 · NYU Human Resource Information Systems team project.** I helped frame a fictional recruiting systems decision, from defining the hiring problems to evaluating trade-offs. In the portfolio adaptation, change the weights and cost assumptions to see how they affect vendor rankings and first-year ROI. The numbers are classroom estimates, not implemented results. [Explore the demo and source](https://github.com/SDuncan34/connectifyr-hris-decision-lab).
+
+[Open the interactive Connectifyr calculator](https://sduncan34.github.io/connectifyr-hris-decision-lab/).
