@@ -12,14 +12,16 @@ I plan and deliver projects across hiring, events, community programs, and acade
 | --- | --- | --- |
 | GLOW Monday Night Mas (Aug. 2025) | Executive production, digital registration and ticketing, analytics, finance, workforce, sourcing and fulfillment | 106 participants (104 paid), four vendors and six sponsors. |
 | M Iz We Carnival Shuttles (2023–2025) | Route planning, driver onboarding, dispatch and passenger communication | The operations brief records growth from one 9-seat van to three 18-seat shuttles. |
-| Lyfe Stylz hiring (2026) | Defined hiring criteria, built a 105-point scorecard, and coordinated a two-stage selection process | Sourced and screened 69+ candidates. |
+| Lyfe Stylz hiring (2026) | Two sourcing rounds, structured interviews, skills testing and onboarding materials | Scored a 25-candidate batch; built a 105-point evaluation and 40+ hiring and HR materials. |
 | Niecy’s Helping Hands (Dec. 2021) | Coordinated a six-person team, volunteer chefs, donors, and shelter distribution | Served 125 people across three Brooklyn shelters. |
 | Connectifyr HRIS (Oct. 17, 2025) | NYU team case on requirements, vendor trade-offs, implementation planning, and project economics | Delivered a classroom business case and adapted it into a [working decision tool](https://sduncan34.github.io/connectifyr-hris-decision-lab/). No implementation is claimed. |
 
 ## HR, people analytics, and partnerships
 
 ### Lyfe Stylz Unisex Salon | Structured hiring
-I sourced and screened 69+ candidates for a Brooklyn salon and built interview guides, a scorecard, and a two-stage process to help the client compare candidates consistently. [See the case study on Vizzy](https://vizzy.com/@shaniceduncan).
+Built a receptionist hiring process for Lyfe Stylz Unisex Salon through SD Consult Services NY. Ran two sourcing rounds across LinkedIn and Indeed, sorted and removed duplicate résumés, scored a 25-candidate batch, and selected five candidates for group interviews. Built a 105-point framework for interviews and skills testing, with guides for group and final rounds.
+
+Created 40+ HR and hiring materials, including a job requisition, recruitment flyers, a digital application form, candidate scorecards, offer templates, and onboarding checklists. Managed interview scheduling and candidate communications, tracked deliverables and billing, and documented the process for the client. [See the case study on Vizzy](https://vizzy.com/@shaniceduncan).
 
 ### Amazon People Analytics | Promotion transparency
 Through Extern, I analyzed employee feedback and proposed a six-week pilot for clearer internal job postings, consistent evaluation, and useful feedback for unsuccessful candidates. The pilot was a proposal, not an implemented Amazon program. [Run the Python demo](https://github.com/SDuncan34/promotion-transparency-demo) using fictional data.
