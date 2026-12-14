@@ -40,3 +40,9 @@ I create campaign graphics for carnival, events, and small-business promotion. M
 - [Javits Frimpong and the xenophobia we must confront in our own communities](https://nowgrenada.com/2026/11/javits-frimpong-and-the-xenophobia-we-must-confront-in-our-own-communities/) | *NOW Grenada*, November 2026. An op-ed about bullying, belonging, and xenophobia in Caribbean diaspora communities.
 - [CSI’s Low Student Success Rates Can Be Tied to Minimal Faculty Diversity](https://thebannercsi.com/2023/02/12/csis-low-student-success-rates-can-be-tied-to-minimal-faculty-diversity/) | *The Banner*, February 2023. An opinion piece about faculty representation and student support at CUNY’s College of Staten Island.
 - [The AMERICA I know](https://lostinthoughtcsi.com/the-america-i-know-shanice-duncan) | *Lost in Thought*, College of Staten Island.
+
+
+## Academic case studies
+
+### Connectifyr | HRIS decision lab
+**October 17, 2025 · NYU Human Resource Information Systems team project.** I helped frame a fictional recruiting systems decision, from defining the hiring problems to evaluating trade-offs. In the portfolio adaptation, change the weights and cost assumptions to see how they affect vendor rankings and first-year ROI. The numbers are classroom estimates, not implemented results. [Explore the demo and source](https://github.com/SDuncan34/connectifyr-hris-decision-lab).
