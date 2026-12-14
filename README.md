@@ -48,3 +48,11 @@ I create campaign graphics for carnival, events, and small-business promotion. M
 **October 17, 2025 · NYU Human Resource Information Systems team project.** I helped frame a fictional recruiting systems decision, from defining the hiring problems to evaluating trade-offs. In the portfolio adaptation, change the weights and cost assumptions to see how they affect vendor rankings and first-year ROI. The numbers are classroom estimates, not implemented results. [Explore the demo and source](https://github.com/SDuncan34/connectifyr-hris-decision-lab).
 
 [Open the interactive Connectifyr calculator](https://sduncan34.github.io/connectifyr-hris-decision-lab/).
+
+
+### More academic and applied work
+
+- **[Workforce Metrics dashboard](https://sduncan34.github.io/academic-work-samples/#workforce)** | **Fall 2025**, NYU HR Analytics team coursework. Filter a synthetic dataset to explore headcount, tenure, review completion and performance reporting.
+- **[Life-Cycle Costing](https://sduncan34.github.io/academic-work-samples/#costing)** | **Spring 2025**, NYU. A short presentation and calculator on how repairs and replacements can change the real cost of costume materials.
+- **[The Risks of Fully Automated AI in Recruitment](https://sduncan34.github.io/academic-work-samples/#recruitment)** | **Fall 2024**, NYU Business Communication. A refreshed presentation on accessibility, human review, and sourcing reliable guidance for hiring tools.
+- **[Bridge to College](https://sduncan34.github.io/academic-work-samples/#bridge)** | **Proposed: January 2 to May 29, 2027.** A Saturday college-readiness concept for East Flatbush students in grades 8–12, developed through SD Tutoring with St. Augustine’s Episcopal Church as the proposed community partner. Separate from the food drive.
